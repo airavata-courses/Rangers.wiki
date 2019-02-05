@@ -1,5 +1,36 @@
 # Welcome to the Rangers wiki!
 
+### Steps to run the User Service on your local machine
+
+1.	Install Java.
+https://www.java.com/en/download/help/download_options.xml#mac
+
+2.	Apache maven setup.
+http://maven.apache.org/
+
+3.	Install MySQL.
+MacOS: https://dev.mysql.com/doc/refman/5.7/en/osx-installation-pkg.html
+Windows: https://dev.mysql.com/doc/refman/5.7/en/windows-installation.html
+Unix: https://dev.mysql.com/doc/refman/5.7/en/binary-installation.html 
+
+4.	Database creation.
+CREATE DATABASE rentnlease;
+USE rentnlease;
+
+CREATE TABLE user (id INTEGER NOT NULL AUTO_INCREMENT, 
+                   firstname VARCHAR(20) NOT NULL, 
+                   lastname VARCHAR(20)  NOT NULL,
+		   password VARCHAR(20) NOT NULL, 
+		   email VARCHAR(30) NOT NULL,
+		   phone VARCHAR(10) NOT NULL, 
+		   PRIMARY KEY (ID) );
+
+CREATE TABLE userOTP (email VARCHAR(20) NOT NULL,
+                      otp INTEGER,
+		      PRIMARY KEY(email));
+
+
+
 ### Steps to run the Email Notification Service on your local machine
 
 Just make sure you have the following set of dependencies installed.
