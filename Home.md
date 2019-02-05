@@ -10,7 +10,8 @@ Just make sure you have the following set of dependencies installed.
     <br/>pip install tornado
     <br/>pip install configparser
     <br/>pip install smtplib
-<br/>Command : python3 notify_user.py
+<h4>Command</h4>
+<br/>python3 notify_user.py
 <h4>POST request</h4>
     <br/>
     <br/>http://localhost:55555/
