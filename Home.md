@@ -54,3 +54,56 @@ Just make sure you have the following set of dependencies installed.
 
 <br/>Response :
     <br/>Mail sent Successfully
+
+### Steps to run the Room Notification Service on your local machine
+
+Steps to install and setup MySql DB.
+
+Brew install mysql. # Windows installation
+
+CREATE DATABASE rangers;
+
+SHOW DATATBASES;
+
+USE rangers
+
+CREATE TABLE rooms
+    -> (
+    ->   id              INT unsigned NOT NULL AUTO_INCREMENT, # Unique ID for the record
+    ->   location            VARCHAR(150) NOT NULL,                # location of the room
+    ->   owneremail           VARCHAR(150) NOT NULL,                # Owner of the room
+    ->   guests           INT NOT NULL,                        # Number of guests in room
+    ->   available           TINYINT NOT NULL,                        # Availability of the room
+    ->   price           INT NOT NULL,                        # Price of the room
+    ->   description           VARCHAR(150) NULL,                # Description of the room
+    ->   wifi           TINYINT NOT NULL,                        # Wifi Availability of the room
+    ->   microwave           TINYINT NOT NULL,                        # Microwave Availability of the room
+    ->   safeCloset           TINYINT NOT NULL,                        # Safe Availability of the room
+    ->   PRIMARY KEY     (id)                                  # Make the id the primary key
+    -> );
+
+SHOW TABLES;
+
+INSERT INTO rooms (location, owneremail, guests, available, price, description, wifi, microwave, safeCloset) VALUES  ("Bloomington", "aangal@iu.edu", 3, TRUE, 200, "Nice view from balcony", TRUE, TRUE, TRUE);
+
+
+select * from rooms;
+
+ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'password'
+
+FLUSH PRIVILEGES;
+
+
+### Steps to run the UI
+
+Install npm
+
+Git Clone
+
+Switch to UI branch
+
+cd Rangers/
+
+npm install
+
+npm start
