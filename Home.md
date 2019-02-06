@@ -93,6 +93,15 @@ ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'password
 
 FLUSH PRIVILEGES;
 
+<h4>To Run RoomService </h4>
+
+Switch to RoomService branch
+
+npm install
+
+npm. start
+
+
 
 ### Steps to run the UI
 
