@@ -1,4 +1,4 @@
-# Welcome to the Rangers wiki!
+# Setup and Installation
 
 ### Steps to run the User Service on your local machine
 
