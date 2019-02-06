@@ -57,7 +57,7 @@ Just make sure you have the following set of dependencies installed.
 
 ### Steps to run the Room Notification Service on your local machine
 
-Steps to install and setup MySql DB.
+<h4>Steps to install and setup MySql DB. </h4>
 
 Brew install mysql. # Windows installation
 
