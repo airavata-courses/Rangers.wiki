@@ -28,7 +28,55 @@
                       <br/>otp INTEGER,
 		      <br/>PRIMARY KEY(email));
 
+<br/>1] Send OTP request.
+<br/>http://localhost:8086
+   
+<br/>Body :
+<br/>   {
+	<br/>"email" : "<email-id>"
+   <br/>}
+   
+   <br/>Response :
+   <br/>You will receive an email with OTP on given email id.
+   
+   
+<br/>2] Validate OTP.
 
+   <br/>http://localhost:8086/validateOTP
+   
+   <br/>Body :
+   <br/>{
+	<br/>"email" : "<email-id>",
+	<br/>"otp" : <OTP-you-received-on-email>
+   <br/>}
+   
+   <br/>Response :
+   <br/>On sucess , registration request gets called.
+   
+<br/>3] Registration.
+
+  <br/> http://localhost:8086/register
+   
+   <br/>Body :
+  <br/> {
+	<br/>"firstname" : "<first-name>",
+	<br/>"lastname" : "<last-name>",
+	<br/>"email" : "<email-id>",
+	<br/>"phone" : "<contact-number>",
+	<br/>"password" : "<password>"
+   <br/>}
+   <br/>Response:
+   <br/>On success add user to 'user' table and return the same user object.
+   
+<br/>4] Login.
+
+<br/>   Body :
+<br/>   {
+<br/>	"email" : "<email-id>",
+<br/>	"password" : "<password>"
+<br/>   }
+<br/>   Response :
+<br/>   on sucess, return all details of loggen in user.
 <br/><br/>
 ### Steps to run the Email Notification Service on your local machine
 
