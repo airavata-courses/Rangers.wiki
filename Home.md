@@ -20,6 +20,6 @@ Technologies used: Python
 
 ## Contacts
 Contact any of us if you need any help.  
-Ameya Angal - aangal@iu.edu  
+Ameya Angal      - aangal@iu.edu  
 Chaitrali Brahme - cbrahme@iu.edu  
-Rohan Kasture - rkasture@iu.edu  
+Rohan Kasture    - rkasture@iu.edu  
