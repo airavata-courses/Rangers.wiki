@@ -39,7 +39,6 @@ Just make sure you have the following set of dependencies installed.
     <br/>pip install Flask-Cors
     <br/>pip install tornado
     <br/>pip install configparser
-    <br/>pip install smtplib
 <h4>Command</h4>
 <br/>python3 notify_user.py
 <h4>POST request</h4>
