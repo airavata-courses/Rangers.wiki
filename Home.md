@@ -2,6 +2,11 @@
 
 This project enables a user to rent and lease rooms. A user can Add listings and view listings depending on operations he does. He gets a notification via email on successful booking. A new user needs to register with a valid email address, password and OTP.
 
+## Napkin Diagram
+![Napkin diagram](https://github.com/airavata-courses/Rangers/blob/master/Napkin%20Drawing.png)
+## Architecture Diagram
+![Architecture diagram](https://github.com/airavata-courses/Rangers/blob/master/Architecture.png)
+
 Microservices:
 
 User Service: This service is responsible for registering a new user, generating OTP, validating OTP, and login.
