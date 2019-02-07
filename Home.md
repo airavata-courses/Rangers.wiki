@@ -7,7 +7,7 @@ This project enables a user to rent and lease rooms. A user can Add listings and
 ## Architecture Diagram
 ![Architecture diagram](https://github.com/airavata-courses/Rangers/blob/master/Architecture.png)
 
-Microservices:
+##Microservices:
 
 User Service: This service is responsible for registering a new user, generating OTP, validating OTP, and login.
 Technologies used: Java, MySQL
