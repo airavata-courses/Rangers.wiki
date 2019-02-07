@@ -44,7 +44,7 @@ Just make sure you have the following set of dependencies installed.
 <br/>python3 notify_user.py
 <h4>POST request</h4>
     <br/>
-    <br/>http://localhost:55555/
+    <br/>http://localhost:55555/notify
     <br/>Body :
     <br/>{
         <br/>"recipient" : "rkasture@iu.edu",
