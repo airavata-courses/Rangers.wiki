@@ -96,6 +96,8 @@ FLUSH PRIVILEGES;
 
 Switch to RoomService branch
 
+cd rangers
+
 npm install
 
 npm. start
