@@ -104,8 +104,6 @@ npm. start
 
 ### Steps to run the UI
 
-Install npm
-
 Git Clone
 
 Switch to UI branch
