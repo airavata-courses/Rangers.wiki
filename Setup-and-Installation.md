@@ -30,6 +30,13 @@
 
 
 <br/><br/>
+
+<br/> To run User Service 
+<br/> git clone
+<br/> git checkout UserService
+<br/> Open userservice project in IDE   
+<br/> OR  go inside folder 'userservice' and run commands 'mvn install' & 'mvn spring-boot:run'
+
 ### Steps to run the Email Notification Service on your local machine
 
 Just make sure you have the following set of dependencies installed.
