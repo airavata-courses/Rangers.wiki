@@ -19,7 +19,7 @@ Notification Service: responsible for sending notifications to user.
 Technologies used: Python
 
 
-## Project Workflow
+## Getting Started
 
 1. Navigate to /login url.
 2. For new User Click on register and enter details.
