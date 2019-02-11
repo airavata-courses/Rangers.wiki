@@ -74,19 +74,18 @@ SHOW DATATBASES;
 USE rangers
 
 CREATE TABLE rooms
-    -> (
-    ->   id              INT unsigned NOT NULL AUTO_INCREMENT, # Unique ID for the record
-    ->   location            VARCHAR(150) NOT NULL,                # location of the room
-    ->   owneremail           VARCHAR(150) NOT NULL,                # Owner of the room
-    ->   guests           INT NOT NULL,                        # Number of guests in room
-    ->   available           TINYINT NOT NULL,                        # Availability of the room
-    ->   price           INT NOT NULL,                        # Price of the room
-    ->   description           VARCHAR(150) NULL,                # Description of the room
-    ->   wifi           TINYINT NOT NULL,                        # Wifi Availability of the room
-    ->   microwave           TINYINT NOT NULL,                        # Microwave Availability of the room
-    ->   safeCloset           TINYINT NOT NULL,                        # Safe Availability of the room
-    ->   PRIMARY KEY     (id)                                  # Make the id the primary key
-    -> );
+(
+id INT unsigned NOT NULL AUTO_INCREMENT,
+location VARCHAR(150) NOT NULL,
+owneremail VARCHAR(150) NOT NULL,
+guests INT NOT NULL,
+available TINYINT NOT NULL,
+price INT NOT NULL,
+description VARCHAR(150) NULL,
+wifi TINYINT NOT NULL,
+microwave TINYINT NOT NULL,
+safeCloset TINYINT NOT NULL,
+PRIMARY KEY (id));
 
 SHOW TABLES;
 
