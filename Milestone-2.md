@@ -26,7 +26,7 @@
 ## Testing CI/CD
 * Dummy commit on each branch.
 
-### Rhino front - end branch
+### UI front - end branch
 **Branch URL**: https://github.com/airavata-courses/Rangers/tree/UI
 
 **Jenkins job**: http://149.165.157.130:8080/job/UI/
