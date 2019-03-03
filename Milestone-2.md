@@ -29,6 +29,8 @@
 ### UI front - end branch
 **Branch URL**: https://github.com/airavata-courses/Rangers/tree/UI
 
+* http://149.165.157.35:3000/login
+
 **Jenkins job**: http://149.165.157.130:8080/job/UI/
 
 ### Room microservice branch
