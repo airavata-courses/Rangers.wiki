@@ -26,6 +26,10 @@
 ## Testing CI/CD
 * Dummy commit on each branch.
 
+## Consul 
+* Consul master running on 149.165.157.130 (Rangers-5) start the consul server.
+* All the microservices join this connection with the server.
+
 ### UI front - end branch
 **Branch URL**: https://github.com/airavata-courses/Rangers/tree/UI
 
