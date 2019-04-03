@@ -19,7 +19,7 @@ All the microservices were containerized using Docker and stored on DockerHub.
 
 ## Steps to run the project
  
-* Jenkins Server: http://149.165.170.222:8080 (Credentials have been mailed to the peer reviewers and AIs)
+* Jenkins Server: http://149.165.157.130:8080 (Credentials have been mailed to the peer reviewers and AIs)
 
 * Check KubeMonkey logs to see different microservices being terminated and check deployment logs to see how the respective pods were killed and new pods were spawned almost immediately.
 
