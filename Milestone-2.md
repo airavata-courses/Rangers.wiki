@@ -4,6 +4,16 @@
 *  CI/CD using Jenkins (Master - slave configuration).
 *  Consul.
 
+## Consul
+Consul is a service mesh solution providing a full-featured control plane with service discovery, configuration, and segmentation functionality. The key features of Consul include Service Discovery, Health Checking, KV Store, Secure Service Communication, and Multi-Datacenter. Every node that provides services to Consul runs a Consul agent. The agents talk to one or more Consul servers. The Consul servers are where data is stored and replicated. The servers themselves elect a leader. 
+
+### Consul usage in Rangers
+* Consul servers are running on 5 different instances including the instances which have the 3 microservices i.e. User, Room and Notification on them, one for UI and one server which acts as the Consul Leader(149.165.157.130).
+* We have eliminated the use of hard-coded API calls to the server by using Consul's discovery feature. A Generic API call which looks like this http://149.165.157.130:3000/login becomes http://userservice.service.consul:3000/login. This masks the IP addresses and is helpful when we are making multiple instances of the same service. We do not have to make any changes to the API call every time a new instance is added. Name resolution will be done in all the consul cluster members.
+* All the service registration to consul agents are done automatically by the services (Python, Node JS and Java services) once it starts thus eliminating static configuration files.
+
+For more information on Consul please visit https://www.consul.io/docs/index.html
+
 ### Deployment on JetStream open stack machines
 * We have 5 ubuntu small VM images from jetstream.
 * One instance for each micro service and one for UI and Jenkins master.
