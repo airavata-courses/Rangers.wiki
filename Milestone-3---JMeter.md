@@ -3,10 +3,10 @@
 
 We started with testing the load on the UI, then went on to our different microservices such as Notify and Room Service.
 The throughput/second and error rate for UI for 3 replicas: <br/>
-Request	Error rate	Throughput/minute
-5000	 0.0	        11939.348
-7000	 0.0	        13821.245
-10000	 0.0	        20383.204
+Request<t/>	Error rate<t/>	Throughput/minute <br/>
+5000<t/>	 0.0<t/>	        11939.348 <br/>
+7000<t/>	 0.0<t/>	        13821.245 <br/>
+10000<t/>	 0.0<t/>	        20383.204 <br/>
 
 
 ##Output:
