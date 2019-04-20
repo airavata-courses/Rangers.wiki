@@ -12,6 +12,9 @@ Consul is a service mesh solution providing a full-featured control plane with s
 * We have eliminated the use of hard-coded API calls to the server by using Consul's discovery feature. A Generic API call which looks like this http://149.165.157.130:3000/login becomes http://userservice.service.consul:3000/login. This masks the IP addresses and is helpful when we are making multiple instances of the same service. We do not have to make any changes to the API call every time a new instance is added. Name resolution will be done in all the consul cluster members.
 * All the service registration to consul agents are done automatically by the services (Python, Node JS and Java services) once it starts thus eliminating static configuration files.
 
+* Consul master running on 149.165.157.130 (Rangers-5) start the consul server.
+* All the microservices join this connection with the server.
+
 For more information on Consul please visit https://www.consul.io/docs/index.html
 
 ### Deployment on JetStream open stack machines
@@ -35,10 +38,6 @@ For more information on Consul please visit https://www.consul.io/docs/index.htm
 
 ## Testing CI/CD
 * Dummy commit on each branch.
-
-## Consul 
-* Consul master running on 149.165.157.130 (Rangers-5) start the consul server.
-* All the microservices join this connection with the server.
 
 ### UI front - end branch
 **Branch URL**: https://github.com/airavata-courses/Rangers/tree/UI
