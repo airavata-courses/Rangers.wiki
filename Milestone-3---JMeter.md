@@ -3,10 +3,12 @@
 
 We started with testing the load on the UI, then went on to our different microservices such as Notify and Room Service.
 The throughput/second and error rate for UI for 3 replicas: <br/>
-Request<t/>	Error rate<t/>	Throughput/minute <br/>
-5000<t/>	 0.0<t/>	        11939.348 <br/>
-7000<t/>	 0.0<t/>	        13821.245 <br/>
-10000<t/>	 0.0<t/>	        20383.204 <br/>
+<table>
+<th> <td>Request</td>	<td>Error rate</td>	<td>Throughput/minute </td> </th>
+<tr> <td>5000</td>	<td>0.0</td>	        <td>11939.348 </td></tr>
+<tr> <td>7000</td>	<td>0.0</td>	        <td>13821.245 </td></tr>
+<tr> <td>10000</td>	<td>0.0</td>	        <td>20383.204 </td></tr>
+</table>
 
 
 ##Output:
