@@ -24,7 +24,7 @@
 		   <br/>email VARCHAR(30) NOT NULL,
 		   <br/>phone VARCHAR(10) NOT NULL, 
 		   <br/>PRIMARY KEY (ID) );
-<br/><br/>CREATE TABLE userOTP <br/>(email VARCHAR(20) NOT NULL,
+<br/><br/>CREATE TABLE userotp <br/>(email VARCHAR(30) NOT NULL,
                       <br/>otp INTEGER,
 		      <br/>PRIMARY KEY(email));
 
