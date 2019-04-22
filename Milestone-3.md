@@ -13,7 +13,7 @@ All docker images are stored on DockerHub.
 
 ### Setup Kubernetes Master-Slave integration
 
-* Created a Kubernetes cluster with the master set up on an Ubuntu 18.04 Quad flavor instance.
+* Created a Kubernetes cluster with the master set up on an Ubuntu 18.04 Quad instance.
 *  Two slave Kubeternes machines to run the containers in its pods.
 *  Kube master handled the deployment of the containers and the replicas on the slave nodes.
 
