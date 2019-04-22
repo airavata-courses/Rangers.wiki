@@ -1,21 +1,21 @@
-## Task accomplished in this milestone
+## Milestone 3 tasks
 
-*  Containerized each service using Docker 
+*  Containerized each microservice through Docker 
 *  Setup Kubernetes Master-Slave integration
-*  CI/CD using Apache Jenkins to build, test and deploy containers on Kubernetes Master
-*  Performed fault tolerance steps using Kube Monkey (Kubernetes variant of Chaos Monkey) 
+*  CI/CD using Jenkins to build, test and deploy containers on Kubernetes Master Server
+*  Also tested for fault tolerance using Kube Monkey
 
 ## Detailed Information
 
-### Containerized each  microservice service using Docker 
+### Containerized each  microservice via Docker 
 
-All the microservices were containerized using Docker and stored on DockerHub. 
+All docker images are stored on DockerHub. 
 
 ### Setup Kubernetes Master-Slave integration
 
-* We created a Kubernetes cluster. The master was set up on an Ubuntu 18.04 Quad flavor instance.
-* We also set up 2 slave Kubeternes machines to run the containers in its pods.
-* Kubernetes master handled the deploying of containers and the replicas on the slave nodes.
+* Created a Kubernetes cluster with the master set up on an Ubuntu 18.04 Quad flavor instance.
+*  Two slave Kubeternes machines to run the containers in its pods.
+*  Kube master handled the deployment of the containers and the replicas on the slave nodes.
 
 ## Steps to run the project
  
@@ -26,5 +26,3 @@ All the microservices were containerized using Docker and stored on DockerHub.
 * Master IP:  149.165.171.144
 * Slave IP 1: 149.165.171.136  
 * Slave IP 2: 149.165.171.59
-* Check KubeMonkey logs to see different microservices being terminated and check deployment logs to see how the respective pods were killed and new pods were spawned almost immediately.
-
