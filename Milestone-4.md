@@ -17,7 +17,7 @@
 
 **IU:** http://149.165.156.200/haproxy?stats
 
-**TACC:** http://129.114.16.209/haproxy?stats
+**TACC:** http://129.114.16.217/haproxy?stats
 
 We used Nginx to internally map all our microservices which helps to eliminate the need to hard-code IP addresses and port numbers and make the code uniform across IU and TACC networks.
 
@@ -30,9 +30,10 @@ We also have different docker files for each microservice (blue and green).
 
 ## Steps to run the Project
 * UI can be accessed on
-IU: http://149.165.156.200 <br/>
-TACC: http://129.114.16.209
+http://js-156-200.jetstream-cloud.org/ <br/>
+
 * Jenkins Server: <br/>
+http://149.165.157.130:8080/login?from=%2F
 
 ## Challenges faced
 * **Blue-Green Deployment:** After doing initial research, we figured out multiple ways to implement Blue-Green deployment. Figuring out the best way for our architecture and application was a challenge.
