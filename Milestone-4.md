@@ -8,7 +8,7 @@
 
 ## Detailed Information
 ### OpenID Connect
-
+* We have used OpenID connect for authentication. To fulfill the requirement we used react-google-login.
 
 ### Setup HAProxy and Nginx reverse proxy on IU and TACC
 * Each HAProxy is connected to both IU and TACC networks which ensures that when any one of the data centers goes down, it redirects the traffic to the other data center. 
