@@ -5,7 +5,7 @@ This project enables a user to rent and lease rooms. A user can Add listings and
 ## Napkin Diagram
 ![Napkin diagram](https://github.com/airavata-courses/Rangers/blob/master/Napkin%20Drawing.png)
 ## Architecture Diagram
-![Architecture diagram](https://github.com/airavata-courses/Rangers/blob/master/Architecture.png)
+![](https://github.com/airavata-courses/Rangers/blob/master/Architecture.PNG)
 
 ## Microservices:
 
